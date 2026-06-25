@@ -5,11 +5,7 @@
 
     <div class="col-12 text-center">
 
-        @if(session('status'))
-        <div class="alert alert-success">
-            {{ session('status') }}
-        </div>
-        @endif
+
 
         <h1 class="fw-bold mb-5">
             Gestione Magazzino
